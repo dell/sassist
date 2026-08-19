@@ -53,43 +53,4 @@ install -p -m644 src/systemd/run-media-iDRAC_NATOSC.mount %{buildroot}%{_unitdir
 %postun
 %systemd_postun_with_restart sassist.service
 
-%changelog
-* Tue May 12 2026 Charles Rose <charles.rose@dell.com> - 0.8.9-1
-- debian package support
-
-* Wed Mar 04 2026 Charles Rose <charles.rose@dell.com> - 0.8.8-1
-- sos, USB storage, move sassist.sh to libexec
-
-* Thu May 29 2025 Charles Rose <charles_rose@dell.com> - 0.8.7-1
-- Update sos cli
-
-* Tue Mar 17 2020 Charles Rose <charles_rose@dell.com> - 0.8.6-1
-- Fix socket files breaking zip file creation.
-- Use labels to mount USB device.
-
-* Thu Nov 01 2018 Charles Rose <charles_rose@dell.com> - 0.8.5-1
-- Retain all content in zip file. Created Makefile.
-
-* Fri Oct 19 2018 Charles Rose <charles_rose@dell.com> - 0.8.4-1
-- PrivateTmp, better error handling, sos plugin changes
-
-* Fri Aug 24 2018 Charles Rose <charles_rose@dell.com> - 0.8.3-1
-- move mount point, enable all sos plugins, some cleanup
-
-* Mon Jun 18 2018 Charles Rose <charles_rose@dell.com> - 0.8.2-1
-- incorporate spec file suggestions from Robert-André Mauchin
-
-* Thu Jun 14 2018 Charles Rose <charles_rose@dell.com> - 0.8.2
-- guess paths for log collectors. fix error handling.
-
-* Thu Jun 14 2018 Charles Rose <charles_rose@dell.com> - 0.8.1
-- add dependency on zip. fix temp dir creation bug
-
-* Mon Apr 02 2018 Charles Rose <charles_rose@dell.com> - 0.8.0
-- add support for supportconfig
-
-* Mon Apr 02 2018 Charles Rose <charles_rose@dell.com> - 0.7.1
-- support multi-distro
-
-* Mon Aug 28 2017 Charles Rose <charles_rose@dell.com> - 0.7.0-1
-- first RPM release
+%autochangelog
